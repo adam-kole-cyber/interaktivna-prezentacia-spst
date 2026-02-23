@@ -1,0 +1,111 @@
+:root {
+    --blue-dark: #1D4ED8;
+    --blue-light: #3B82F6;
+    --navy: #0F172A;
+    --yellow: #FFD42E;
+    --violet: #AAA5FF;
+    --cyan: #60C4FF;
+    --bg: #F8FAFC;
+    --text-dark: #1E293B;
+    --border-color: #E2E8F0;
+
+    --card-radius: 14px;
+    --board-width: 100px;    /* premenné sú menené cez JS tieto hodnoty sa nikdy nezobrazia*/
+    --board-height: 100px;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--navy);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+header {
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+    backdrop-filter: blur(6px);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    height: 48px;
+    width: 48px;
+}
+
+header h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+footer {
+    background: var(--navy);
+    padding: 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
+    color: white;
+}
+
+.category-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(6px);
+}
+
+.section-card {
+    border-radius: var(--card-radius);
+    background: white;
+    box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+    padding: 1.6rem;
+}
+
+
+.glass {
+    background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    padding: 2.2rem;
+    border-radius: 16px;
+    text-align: center;
+    backdrop-filter: blur(6px) saturate(120%);
+    box-shadow: 0 8px 30px rgba(13, 42, 148, 0.25);
+}
+
+.menu button {
+    color: white;
+    font-size: 1.5rem;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 200px;
+}
+
+.menu button:hover {
+    background-color: #f0db6e;
+    color: #333;
+}
+
+.btn-category {
+    border: none;
+    border-radius: 14px;
+    padding: 1.2rem 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: #fff;
+}
+
+.btn-category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}

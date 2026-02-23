@@ -1,0 +1,40 @@
+body {
+    background: #8fbeff !important;
+}
+
+.game-board {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    justify-content: center;
+    width: 90vw;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-image: url('/logospstsnv-175x175.png');  /* cesta na stránke */
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, background-image 0.3s ease;
+}
+
+.card.flipped {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .menu button {
+        font-size: 1.3rem;
+        width: 100%;
+    }
+
+    .game-board {
+        width: 95vw;
+    }
+}

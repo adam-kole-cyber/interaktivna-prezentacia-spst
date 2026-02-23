@@ -1,0 +1,79 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+    color: white;
+    overflow: hidden;
+    border-bottom-left-radius: 28px;
+    border-bottom-right-radius: 28px;
+}
+
+.hero .glass {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+    padding: 2.2rem;
+    border-radius: 16px;
+    text-align: center;
+    backdrop-filter: blur(6px) saturate(120%);
+    box-shadow: 0 8px 30px rgba(13, 42, 148, 0.25);
+    max-width: 900px;
+    margin: 1rem;
+}
+
+.hero .logo-circle {
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.12);
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p.lead {
+    opacity: 0.95;
+    margin-bottom: 1rem;
+}
+
+section {
+    padding: 3.2rem 0;
+}
+
+.course-card {
+    border-radius: 14px;
+    padding: 1.2rem;
+    border: 1px solid rgba(59, 130, 246, 0.06);
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(16, 24, 40, 0.08);
+}
+
+.course-icon {
+    width: 62px !important;
+    height: 62px !important;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue-light));
+    color: white;
+}
+
+footer {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+@media (max-width: 575px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+}

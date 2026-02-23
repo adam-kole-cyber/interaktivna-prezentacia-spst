@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Stredná priemyselná škola technická</title>
+    <link rel="icon" type="image/x-icon" href="/src/assets/images/logospstsnv-175x175.png">
+
+    <link rel="stylesheet" href="/src/assets/css/style.css">
+    <link rel="stylesheet" href="/src/assets/css/pages/quiz.css">
+</head>
+<body class="d-flex flex-column justify-content-center">
+
+<!-- hlavička -->
+<header class="text-white d-flex justify-content-between align-items-center">
+    <a href="/index.html" style="text-decoration: none; color: white"><i class="bi bi-arrow-left fs-1"></i></a>
+    <div class="d-flex flex-row justify-content-center align-items-center">
+        <img src="/src/assets/images/logospstsnv-175x175.png" alt="Logo školy" class="img-thumbnail mx-auto">
+        <h1 class="ms-3">Stredná priemyselná škola technická</h1>
+    </div>
+    <div></div>
+</header>
+
+<!-- hlavná časť stránky -->
+<div class="container text-center mt-auto">
+    <div id="category-screen" class="category-card"  style="background-color: var(--bg);">
+        <h2 class="mb-4" style="font-family: Poppins, sans-serif">Kvíz</h2>
+        <div class="row g-3 justify-content-center">
+            <div class="col-sm-6 col-md-5">
+                <button onclick="selectCategory('historia')" class="btn-category w-100"
+                        style="background-color: var(--yellow); color: var(--navy);">
+                    <i class="bi bi-building fs-1"></i><br> História školy
+                </button>
+            </div>
+            <div class="col-sm-6 col-md-5">
+                <button onclick="selectCategory('studijne_odbori')" class="btn-category w-100"
+                        style="background-color: var(--cyan);">
+                    <i class="bi bi-terminal-fill fs-1"></i><br> Odbory a štúdium
+                </button>
+            </div>
+            <div class="col-sm-6 col-md-5">
+                <button onclick="selectCategory('skola_dnes')" class="btn-category w-100"
+                        style="background-color: var(--violet);">
+                    <i class="bi bi-cpu-fill fs-1"></i><br> Škola dnes
+                </button>
+            </div>
+            <div class="col-sm-6 col-md-5">
+                <button onclick="selectCategory('cov')" class="btn-category w-100"
+                        style="background-color: var(--yellow); color: var(--navy);">
+                    <i class="bi bi-gear-fill fs-1"></i><br> COV
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- hracia plocha -->
+    <div id="quiz-screen" class="d-none mt-5 category-card"  style="background-color: var(--bg);">
+        <h2 id="question" class="mb-4"></h2>
+        <div id="answers" class="row gx-2 gy-3 justify-content-center"></div>
+    </div>
+</div>
+
+<!-- footer -->
+<footer class="text-center text-white">
+    © <span id="year"></span> Stredná priemyselná škola technická SNV • Interaktívna prezentácia
+</footer>
+<script type="module" src="/src/quiz/main.js"></script>
+</body>
+</html>

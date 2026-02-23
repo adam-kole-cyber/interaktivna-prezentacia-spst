@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Stredná priemyselná škola technická</title>
+    <link rel="icon" type="image/x-icon" href="/src/assets/images/logospstsnv-175x175.png">
+
+    <link rel="stylesheet" href="/src/assets/css/style.css">
+    <link rel="stylesheet" href="/src/assets/css/pages/anketa.css">
+</head>
+<body class="d-flex flex-column">
+
+<!-- hlavička -->
+<header class="text-white d-flex justify-content-between align-items-center">
+    <a href="/index.html" style="text-decoration: none; color: white"><i class="bi bi-arrow-left fs-1"></i></a>
+    <div class="d-flex flex-row justify-content-center align-items-center">
+        <img src="/src/assets/images/logospstsnv-175x175.png" alt="Logo školy" class="img-thumbnail mx-auto">
+        <h1 class="ms-3">Stredná priemyselná škola technická</h1>
+    </div>
+    <div></div>
+</header>
+
+<!-- hlavná čásť stránky -->
+<div class="container mt-auto">
+    <main>
+        <div class="container">
+            <div class="survey-container" id="surveyContainer">
+                <h2 class="mb-4 text-center" style="font-family: Poppins, sans-serif">Anketa</h2>
+                <div class="progress-container"> <!-- progress bar -->
+                    <div class="progress">
+                        <div class="progress-bar" id="progressBar" style="width: 16.67%"></div>
+                    </div>
+                    <div class="progress-text">
+                        Otázka <span id="currentStep">1</span> z <span id="totalSteps">6</span>
+                    </div>
+                </div>
+
+                <form id="surveyForm">
+                    <!-- Otázka 1 -->
+                    <div class="step active" data-question="1">
+                        <h5>Plánujete študovať na našej škole?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Áno" data-name="study">
+                                Áno
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Nie" data-name="study">
+                                Nie
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Neviem" data-name="study">
+                                Neviem
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Otázka 2 -->
+                    <div class="step" data-question="2">
+                        <h5>O aký odbor máte záujem?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Strojárstvo" data-name="field">
+                                Strojárstvo
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Technické lýceum" data-name="field">
+                                Technické lýceum
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Informačné a sieťové technológie" data-name="field">
+                                Informačné a sieťové technológie
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Elektrotechnika" data-name="field">
+                                Elektrotechnika
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Mechatronika" data-name="field">
+                                Mechatronika
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Logistika" data-name="field">
+                                Logistika
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Neviem" data-name="field">
+                                Neviem
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Ani jeden" data-name="field">
+                                Ani jeden
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Otázka 3 -->
+                    <div class="step" data-question="3">
+                        <h5>Odkiaľ viete o našej škole?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Internet / Sociálne siete"
+                                    data-name="source">
+                                Internet / Sociálne siete
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Od známych" data-name="source">
+                                Od známych
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Zo základnej školy" data-name="source">
+                                Zo základnej školy
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Prechádzal som okolo"
+                                    data-name="source">
+                                Prechádzal som okolo
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Iné" data-name="source">
+                                Iné
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Otázka 4 -->
+                    <div class="step" data-question="4">
+                        <h5>Počuli ste o týchto pojmoch?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Python, JavaScript, C++" data-name="terms">
+                                Python, JavaScript, C++
+                            </button>
+                            <button type="button" class="answer-btn" data-value="HTML, CSS, React" data-name="terms">
+                                HTML, CSS, React
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Arduino, Raspberry Pi" data-name="terms">
+                                Arduino, Raspberry Pi
+                            </button>
+                            <button type="button" class="answer-btn" data-value="CNC, CAD, CAM" data-name="terms">
+                                CNC, CAD, CAM
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Poznám viacero" data-name="terms">
+                                Poznám viacero
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Nepoznám žiadne" data-name="terms">
+                                Nepoznám žiadne
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Otázka 5 -->
+                    <div class="step" data-question="5">
+                        <h5>Aká je vaša úroveň znalostí v IT?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Žiadne" data-name="level">
+                                Žiadne
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Základné" data-name="level">
+                                Základné
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Pokročilé" data-name="level">
+                                Pokročilé
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Expert" data-name="level">
+                                Expert
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Otázka 6 -->
+                    <div class="step" data-question="6">
+                        <h5>Čo vás najviac zaujíma?</h5>
+                        <div class="btn-group">
+                            <button type="button" class="answer-btn" data-value="Tvorba aplikácií a webov"
+                                    data-name="interest">
+                                Tvorba aplikácií a webov
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Hardware a elektrotechnika"
+                                    data-name="interest">
+                                Hardware a elektrotechnika
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Siete a kybernetická bezpečnosť"
+                                    data-name="interest">
+                                Siete a kybernetická bezpečnosť
+                            </button>
+                            <button type="button" class="answer-btn" data-value="CNC a presné obrábanie"
+                                    data-name="interest">
+                                CNC a presné obrábanie
+                            </button>
+                            <button type="button" class="answer-btn" data-value="Neviem" data-name="interest">
+                                Neviem
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Navigacia -->
+                <div class="navigation">
+                    <button type="button" class="btn-nav btn-back" id="btnBack" disabled>
+                        ← Späť
+                    </button>
+                    <button type="button" class="btn-nav btn-next" id="btnNext" disabled>
+                        Ďalej →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vysledky -->
+            <div class="survey-container results-container" id="resultsContainer">
+                <h2 class="text-center mb-4" style="color: darkred">Vyhodnotenie ankety</h2>
+
+                <!-- Statistika -->
+                <div class="stats-grid" id="statsGrid">
+                    <div class="stat-card">
+                        <span class="stat-number" id="totalResponses">0</span>
+                        <span class="stat-label">Celkový počet odpovedí</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="interestPercent">0%</span>
+                        <span class="stat-label">Záujem o školu</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="topField">-</span>
+                        <span class="stat-label">Najpopulárnejší odbor</span>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-show-charts" id="btnShowCharts">
+                    Zobraziť grafy
+                </button>
+
+                <!-- Sekcia grafov -->
+                <div class="charts-section" id="chartsSection">
+                    <div class="charts-grid">
+                        <div class="chart-container">
+                            <h6>Plánujete študovať na našej škole?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartStudy"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <h6>O aký odbor máte záujem?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartField"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <h6>Odkiaľ viete o našej škole?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartSource"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <h6>Počuli ste o týchto pojmoch?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartTerms"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <h6>Aká je vaša úroveň znalostí v IT?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartLevel"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <h6>Čo vás najviac zaujíma?</h6>
+                            <div class="chart-wrapper">
+                                <canvas id="chartInterest"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tlacidla -->
+                <div class="action-buttons">
+                    <button type="button" class="btn-action btn-download" id="btnDownload">
+                        Stiahnuť výsledky
+                    </button>
+                    <button type="button" class="btn-action btn-clear" id="btnClear">
+                        Vymazať dáta
+                    </button>
+                    <button type="button" class="btn-action btn-new" id="btnNewSurvey">
+                        Nová odpoveď
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<footer class="text-center text-white">
+    © <span id="year"></span> Stredná priemyselná škola technická SNV • Interaktívna prezentácia
+</footer>
+
+<script type="module" src="/src/anketa/main.js"></script>
+</body>
+</html>
